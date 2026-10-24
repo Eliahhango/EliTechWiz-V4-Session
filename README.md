@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://i.postimg.cc/cCxcnwFt/todaysession.png" width="1200" height="400" alt="Today Session Logo">
-  <h1>✨ TODAY SESSION ✨</h1>
+  <img src="public/logo.svg" width="120" height="120" alt="EliTechWiz-V4 Logo">
+  <h1>✨ ELITECHWIZ-V4 ✨</h1>
   
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=25&pause=1000&color=8B5CF6&center=true&vCenter=true&width=435&lines=WhatsApp+Session+Generator;Professional+%26+Secure;Built+by+LavvorStudio" alt="Typing SVG" />
@@ -9,17 +9,17 @@
   <p><b>Professional WhatsApp Session ID Generator by LavvorStudio</b></p>
 
   <p align="center">
-    <a href="https://vercel.com/new/clone?repository-url=https://github.com/Lavvordev/Today-Session"><img src="https://vercel.com/button" alt="Deploy to Vercel" height="32"></a>
-    <a href="https://heroku.com/deploy?template=https://github.com/Lavvordev/Today-Session"><img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku" height="32"></a>
+    <a href="https://vercel.com/new/clone?repository-url=https://github.com/Eliahhango/EliTechWiz-V4"><img src="https://vercel.com/button" alt="Deploy to Vercel" height="32"></a>
+    <a href="https://heroku.com/deploy?template=https://github.com/Eliahhango/EliTechWiz-V4"><img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku" height="32"></a>
     <a href="https://render.com/deploy"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="32"></a>
-    <a href="https://railway.app/new/import?template=https://github.com/Lavvordev/Today-Session"><img src="https://railway.app/button.svg" alt="Deploy on Railway" height="32"></a>
+    <a href="https://railway.app/new/import?template=https://github.com/Eliahhango/EliTechWiz-V4"><img src="https://railway.app/button.svg" alt="Deploy on Railway" height="32"></a>
   </p>
 </div>
 
 <div align="center">
 
-[![GitHub stars](https://img.shields.io/github/stars/Lavvordev/Today-Session?style=social)](https://github.com/Lavvordev/Today-Session/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Lavvordev/Today-Session?style=social)](https://github.com/Lavvordev/Today-Session/network)
+[![GitHub stars](https://img.shields.io/github/stars/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4/network)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 
@@ -29,7 +29,7 @@
 
 ## 📌 About
 
-**Today Session** is a high-performance, web-based WhatsApp Session ID Generator. It provides a seamless way to generate authentication sessions for WhatsApp bots and applications using modern web technologies.
+**EliTechWiz-V4** is a high-performance, web-based WhatsApp Session ID Generator. It provides a seamless way to generate authentication sessions for WhatsApp bots and applications using modern web technologies.
 
 ### ✨ Features
 
@@ -47,8 +47,8 @@
 ## 📥 Installation
 
 ```bash
-git clone https://github.com/Lavvordev/Today-Session.git
-cd Today-Session
+git clone https://github.com/Eliahhango/EliTechWiz-V4.git
+cd EliTechWiz-V4
 npm install
 npm run dev
 ```
@@ -60,15 +60,15 @@ npm run dev
 Manage your entire application branding and behavior from a single file:
 
 ```ini
-webName=Today Session
-webLogoUrl=https://i.postimg.cc/wTHBDF5J/Today-Session-logo.png
+webName=EliTechWiz-V4
+webLogoUrl=/logo.svg
 companyName=LavvorStudio
 companyTagline=Build apps, WhatsApp bots, and websites
 primaryColor=8B5CF6
 secondaryColor=14B8A6
-sessionPrefix=TODAY:~
+sessionPrefix=ELITECHWIZ-V4:~
 sessionMode=short
-githubRepo=https://github.com/Lavvordev/Today-Session
+githubRepo=https://github.com/Eliahhango/EliTechWiz-V4
 whatsappChannel=https://whatsapp.com/channel/0029VbBr866KLaHfX8d5y32z
 supportEmail=support@lavvorstudio.com
 privacyPolicyUrl=/privacy
@@ -99,13 +99,13 @@ footerText=All rights reserved
 ## 🔑 Session ID Format
 
 ```
-TODAY:~base64_encoded_session_data
+ELITECHWIZ-V4:~base64_encoded_session_data
 ```
 
 ### Usage in Bots:
 
 ```env
-SESSION_ID=TODAY:~your_generated_id
+SESSION_ID=ELITECHWIZ-V4:~your_generated_id
 ```
 
 ---
@@ -113,7 +113,7 @@ SESSION_ID=TODAY:~your_generated_id
 ## 📁 Project Structure
 
 ```
-Today-Session/
+EliTechWiz-V4/
 ├── server.ts         # Main Express + Vite server
 ├── qr.js             # QR code generation logic
 ├── pair.js           # Pairing code generation logic

@@ -1,13 +1,13 @@
 /**
 ============================================================================
-@project Today-Session
+@project EliTechWiz-V4
 @title WhatsApp Session ID Generator
 @author LavvorStudio
 @copyright 2026 LavvorStudio. All rights reserved.
 @version 1.0.0
 @date 09 April 2026
 @license MIT
-@repository https://github.com/Lavvordev/Today-Session
+@repository https://github.com/Eliahhango/EliTechWiz-V4
 ============================================================================
 Generate WhatsApp Session IDs, QR, Pairing Code
 One File Customization, Easy Deploy, Fast Setup
@@ -34,7 +34,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const router = express.Router();
-const sessionDir = path.join(__dirname, 'auth_info_today');
+const sessionDir = path.join(__dirname, 'auth_info_elitechwiz_v4');
 
 async function cleanAuthDir(id) {
     const sessionPath = path.join(sessionDir, id);

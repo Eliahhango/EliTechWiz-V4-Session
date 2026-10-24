@@ -1,13 +1,13 @@
 /**
 ============================================================================
-@project Today-Session
+@project EliTechWiz-V4
 @title WhatsApp Session ID Generator
 @author LavvorStudio
 @copyright 2026 LavvorStudio. All rights reserved.
 @version 1.0.0
 @date 09 April 2026
 @license MIT
-@repository https://github.com/Lavvordev/Today-Session
+@repository https://github.com/Eliahhango/EliTechWiz-V4
 ============================================================================
 Generate WhatsApp Session IDs, QR, Pairing Code
 One File Customization, Easy Deploy, Fast Setup
@@ -44,15 +44,15 @@ function loadSettings() {
     
     // Default values if not present
     return {
-        webName: config.webName || 'Today Session',
-        webLogoUrl: config.webLogoUrl || 'https://i.imgur.com/6I5qVqZ.png',
+        webName: config.webName || 'EliTechWiz-V4',
+        webLogoUrl: config.webLogoUrl || '/logo.svg',
         companyName: config.companyName || 'LavvorStudio',
         companyTagline: config.companyTagline || 'Build apps, WhatsApp bots, and websites',
         primaryColor: config.primaryColor || '8B5CF6',
         secondaryColor: config.secondaryColor || '14B8A6',
-        sessionPrefix: config.sessionPrefix || 'TODAY:~',
+        sessionPrefix: config.sessionPrefix || 'ELITECHWIZ-V4:~',
         sessionMode: config.sessionMode || 'short',
-        githubRepo: config.githubRepo || 'https://github.com/Lavvordev/Today-Session',
+        githubRepo: config.githubRepo || 'https://github.com/Eliahhango/EliTechWiz-V4',
         whatsappChannel: config.whatsappChannel || 'https://whatsapp.com/channel/0029VbBr866KLaHfX8d5y32z',
         supportEmail: config.supportEmail || 'support@lavvorstudio.com',
         privacyPolicyUrl: config.privacyPolicyUrl || '/privacy',
