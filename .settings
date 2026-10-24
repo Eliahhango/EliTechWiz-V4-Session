@@ -6,7 +6,7 @@
 # @version 1.0.0
 # @date 09 April 2026
 # @license MIT
-# @repository https://github.com/Eliahhango/EliTechWiz-V4
+# @repository https://github.com/Eliahhango/EliTechWiz-V4-Session-Session
 # ============================================================================
 # Generate WhatsApp Session IDs, QR, Pairing Code
 # One File Customization, Easy Deploy, Fast Setup
@@ -26,7 +26,7 @@ primaryColor=8B5CF6
 secondaryColor=14B8A6
 sessionPrefix=ELITECHWIZ-V4:~
 sessionMode=short
-githubRepo=https://github.com/Eliahhango/EliTechWiz-V4
+githubRepo=https://github.com/Eliahhango/EliTechWiz-V4-Session-Session
 whatsappChannel=https://whatsapp.com/channel/0029VbBr866KLaHfX8d5y32z
 supportEmail=support@lavvorstudio.com
 privacyPolicyUrl=/privacy
