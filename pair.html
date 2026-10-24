@@ -7,7 +7,7 @@
 @version 1.0.0
 @date 09 April 2026
 @license MIT
-@repository https://github.com/Eliahhango/EliTechWiz-V4-Session-Session
+@repository https://github.com/Eliahhango/EliTechWiz-V4-Session
 ============================================================================
 Generate WhatsApp Session IDs, QR, Pairing Code
 One File Customization, Easy Deploy, Fast Setup
@@ -134,9 +134,9 @@ One File Customization, Easy Deploy, Fast Setup
                 <label class="block text-sm font-semibold text-gray-400 mb-3 uppercase tracking-widest">Phone Number</label>
                 <div class="relative">
                     <i class="fas fa-phone absolute left-5 top-1/2 -translate-y-1/2 text-gray-500"></i>
-                    <input type="tel" id="phoneNumber" placeholder="923001234567" class="input-glass w-full py-4 pl-14 pr-6 rounded-2xl text-lg font-medium">
+                    <input type="tel" id="phoneNumber" placeholder="255688164510" inputmode="numeric" autocomplete="tel" class="input-glass w-full py-4 pl-14 pr-6 rounded-2xl text-lg font-medium">
                 </div>
-                <p class="text-[10px] text-gray-500 mt-3 px-2">Example: 923001234567 (No spaces or + sign)</p>
+                <p class="text-[10px] text-gray-500 mt-3 px-2">Include the country code, e.g. 255688164510 (Tanzania). No spaces or + sign.</p>
             </div>
 
             <button id="generateBtn" class="btn-primary w-full py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 shadow-lg">
@@ -154,7 +154,8 @@ One File Customization, Easy Deploy, Fast Setup
                     </button>
                 </div>
                 <p class="text-xs text-gray-500 mt-6 leading-relaxed">
-                    Open WhatsApp > Settings > Linked Devices > Link with Phone Number instead.
+                    Open WhatsApp > Settings > Linked Devices > Link with Phone Number instead.<br>
+                    Enter this code now. Generating another code will cancel this one.
                 </p>
             </div>
 
@@ -213,8 +214,8 @@ One File Customization, Easy Deploy, Fast Setup
                     currentCode = data.code;
                     codeText.textContent = currentCode;
                     resultDiv.classList.remove('hidden');
-                    generateBtn.innerHTML = 'Generate Code';
-                    generateBtn.disabled = false;
+                    generateBtn.innerHTML = '<i class="fas fa-check"></i> Code Ready';
+                    generateBtn.disabled = true;
                 } else {
                     throw new Error(data.error || 'Failed to generate code');
                 }
@@ -222,6 +223,15 @@ One File Customization, Easy Deploy, Fast Setup
                 alert('Error: ' + error.message);
                 generateBtn.innerHTML = 'Generate Code';
                 generateBtn.disabled = false;
+            }
+        });
+
+        phoneInput.addEventListener('input', () => {
+            if (currentCode) {
+                currentCode = '';
+                resultDiv.classList.add('hidden');
+                generateBtn.disabled = false;
+                generateBtn.innerHTML = 'Generate Code';
             }
         });
 

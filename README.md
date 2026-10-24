@@ -9,17 +9,17 @@
   <p><b>Professional WhatsApp Session ID Generator by LavvorStudio</b></p>
 
   <p align="center">
-    <a href="https://vercel.com/new/clone?repository-url=https://github.com/Eliahhango/EliTechWiz-V4-Session-Session"><img src="https://vercel.com/button" alt="Deploy to Vercel" height="32"></a>
-    <a href="https://heroku.com/deploy?template=https://github.com/Eliahhango/EliTechWiz-V4-Session-Session"><img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku" height="32"></a>
+    <a href="https://vercel.com/new/clone?repository-url=https://github.com/Eliahhango/EliTechWiz-V4-Session"><img src="https://vercel.com/button" alt="Deploy to Vercel" height="32"></a>
+    <a href="https://heroku.com/deploy?template=https://github.com/Eliahhango/EliTechWiz-V4-Session"><img src="https://www.herokucdn.com/deploy/button.svg" alt="Deploy to Heroku" height="32"></a>
     <a href="https://render.com/deploy"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="32"></a>
-    <a href="https://railway.app/new/import?template=https://github.com/Eliahhango/EliTechWiz-V4-Session-Session"><img src="https://railway.app/button.svg" alt="Deploy on Railway" height="32"></a>
+    <a href="https://railway.app/new/import?template=https://github.com/Eliahhango/EliTechWiz-V4-Session"><img src="https://railway.app/button.svg" alt="Deploy on Railway" height="32"></a>
   </p>
 </div>
 
 <div align="center">
 
-[![GitHub stars](https://img.shields.io/github/stars/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4-Session-Session/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4-Session-Session/network)
+[![GitHub stars](https://img.shields.io/github/stars/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4-Session/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Eliahhango/EliTechWiz-V4?style=social)](https://github.com/Eliahhango/EliTechWiz-V4-Session/network)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 [![Node Version](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
 
@@ -47,7 +47,7 @@
 ## 📥 Installation
 
 ```bash
-git clone https://github.com/Eliahhango/EliTechWiz-V4-Session-Session.git
+git clone https://github.com/Eliahhango/EliTechWiz-V4-Session.git
 cd EliTechWiz-V4
 npm install
 npm run dev
@@ -68,7 +68,8 @@ primaryColor=8B5CF6
 secondaryColor=14B8A6
 sessionPrefix=ELITECHWIZ-V4:~
 sessionMode=short
-githubRepo=https://github.com/Eliahhango/EliTechWiz-V4-Session-Session
+defaultCountryCode=255
+githubRepo=https://github.com/Eliahhango/EliTechWiz-V4-Session
 whatsappChannel=https://whatsapp.com/channel/0029VbBr866KLaHfX8d5y32z
 supportEmail=support@lavvorstudio.com
 privacyPolicyUrl=/privacy
@@ -90,7 +91,7 @@ footerText=All rights reserved
 ### Method 2: Pairing Code
 1. Open the application URL.
 2. Click **"Pairing Code Method"**.
-3. Enter your WhatsApp number with country code (e.g., `923001234567`).
+3. Enter your WhatsApp number with country code (e.g., `255688164510`). A leading `0` is accepted when `defaultCountryCode` is set.
 4. Click **"Generate Code"** and enter the 8-digit code in WhatsApp.
 5. Your Session ID will be sent directly to your WhatsApp.
 
